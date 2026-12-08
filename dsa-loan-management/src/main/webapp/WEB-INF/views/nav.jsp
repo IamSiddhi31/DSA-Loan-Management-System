@@ -1,0 +1,1 @@
+<nav><a class="brand" href="/">DSA<span>.</span></a><div><a href="/">Home</a><a href="/logout">Logout</a></div></nav>

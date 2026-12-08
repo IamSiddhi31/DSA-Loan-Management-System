@@ -1,0 +1,1 @@
+package com.dsa.repository; import org.springframework.data.jpa.repository.JpaRepository; import com.dsa.entity.LoanType; import java.util.List; public interface LoanTypeRepository extends JpaRepository<LoanType,Integer>{ List<LoanType> findByActiveTrue(); }

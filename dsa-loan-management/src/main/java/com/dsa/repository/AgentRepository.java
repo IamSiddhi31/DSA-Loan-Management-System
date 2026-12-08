@@ -1,0 +1,1 @@
+package com.dsa.repository; import org.springframework.data.jpa.repository.JpaRepository; import com.dsa.entity.Agent; import java.util.Optional; public interface AgentRepository extends JpaRepository<Agent,Integer>{ Optional<Agent> findByUsernameAndPassword(String u,String p); }

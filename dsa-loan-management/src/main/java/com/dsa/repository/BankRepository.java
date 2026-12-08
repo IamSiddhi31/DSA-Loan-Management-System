@@ -1,0 +1,1 @@
+package com.dsa.repository; import org.springframework.data.jpa.repository.JpaRepository; import com.dsa.entity.Bank; import java.util.List; public interface BankRepository extends JpaRepository<Bank,Integer>{ List<Bank> findByActiveTrue(); }
